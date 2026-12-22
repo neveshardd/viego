@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mono Viego na selva</title>
+<meta name="description" content="Escolha sua rota e veja o que pegar e o que fazer para a gente ganhar.">
+<meta property="og:title" content="Sou mono Viego. Veja como ganhar comigo">
+<meta property="og:description" content="Escolha sua rota e veja o que pegar e o que fazer. Leva 30 segundos.">
+<meta property="og:image" content="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Viego_0.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Viego.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@600;800&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#15222d;--alt:#1e303d;--ink:#eef5f3;--dim:#b3c5c8;--mint:#6fe0b4;--line:#38505d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,button,.n b{font-family:Figtree,system-ui,sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(34px,5vw,52px);font-weight:800;text-wrap:balance}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
+h3{font-size:19px;font-weight:600;line-height:1.3}
+p{margin:0}
+.w{padding-inline:max(5vw,18px)}
+.w>*{max-width:1160px;margin-inline:auto}
+.hero{background:linear-gradient(90deg,#15222d 12%,#15222dcc 45%,#15222d00 78%),url(https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Viego_0.jpg) 50% 18%/cover;padding-block:clamp(32px,6vw,72px)}
+.hero p{max-width:30em;margin-top:14px;font-size:17px}
+.n{display:flex;flex-wrap:wrap;gap:10px 32px;margin-top:22px;font-size:14px}
+.n b{display:block;font-size:30px;font-weight:800;color:var(--mint)}
+.role{background:var(--alt);padding-block:28px 36px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
+button{border:0;border-radius:8px;min-height:52px;background:#2c4351;color:var(--ink);font-size:17px;font-weight:600;cursor:pointer}
+button[aria-selected=true]{background:var(--mint);color:#10231f}
+button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.panel{display:grid;grid-template-columns:1fr 1fr;gap:28px 48px;margin-top:26px}
+.panel[hidden]{display:none}
+.ch{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:14px 10px;margin:14px 0}
+.ch div{font-size:14px;text-align:center}
+.ch img{display:block;width:64px;height:64px;border-radius:8px;margin:0 auto 5px}
+.dim{color:var(--dim)}
+ul{margin:12px 0 0;padding-left:20px}li{margin-bottom:8px}li::marker{color:var(--mint)}
+.sec{padding-block:clamp(36px,5vw,60px)}
+dl{margin:18px auto 0}
+dl div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:6px 36px;padding-block:18px}
+dl div+div{border-top:1px solid var(--line)}
+dt{font:600 19px/1.3 Figtree,system-ui,sans-serif}dd{margin:0}
+.key{background:var(--mint);color:#10231f;margin-inline:-18px;padding-inline:18px;border-radius:8px}
+dl .key,dl .key+div{border-top:0}
+footer{padding-block:24px;font-size:13px;color:var(--dim);background:var(--alt)}
+a{color:var(--mint)}
+@media(max-width:700px){
+.hero{background:linear-gradient(0deg,#15222d 48%,#15222d00 88%),url(https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Viego_0.jpg) 78% 0/auto 300px no-repeat,#15222d;padding-block:165px 24px}
+.hero p{font-size:16px}.n{gap:10px 24px}.n b{font-size:25px}
+.panel,dl div{grid-template-columns:minmax(0,1fr)}button{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero w"><div>
+<h1>Sou mono Viego. Joga comigo que a gente ganha.</h1>
+<p>Jungle, Diamante 2, jogando aqui em conta smurf. Quando eu mato um, viro ele, me curo e parto pro próximo. Preciso só de duas coisas: alguém que prenda o inimigo e alguém que me mantenha vivo.</p>
+<div class="n"><div><b>64%</b>de vitória com Viego</div><div><b>78</b>partidas na temporada</div><div><b>4,08</b>de KDA</div></div>
+</div></header>
+
+<main>
+<section class="role w"><h2>Qual é a sua rota?</h2>
+<div class="tabs" role="tablist" aria-label="Rota" id="tabs"></div>
+<div id="panels"></div></section>
+
+<section class="sec w"><h2>Se acontecer isso, faz isso</h2>
+<dl>
+<div class="key"><dt>O ADC ficou muito pra trás</dt><dd>Suporte, larga o bot e vem comigo: ward, peel e escudo em mim. ADC, farma seguro na torre e não aceita luta. Você volta pro jogo com farm, e a gente ganha tempo do outro lado.</dd></div>
+<div><dt>Eu estou forte</dt><dd>Agrupa e luta perto de mim. Prende um alvo, eu mato e começo a resetar. Se der, deixa a kill com recompensa pra mim.</dd></div>
+<div><dt>Quem está forte é você</dt><dd>Ótimo, então a gente joga por você. Avisa no chat e luta do meu lado: você bate, eu limpo. Só não vai sozinho.</dd></div>
+<div><dt>Você perdeu a rota</dt><dd>Para de trocar, farma na torre e avisa quando o inimigo sumir. Não morrer de novo já ajuda muito.</dd></div>
+<div><dt>Vai nascer dragão ou Barão</dt><dd>Empurra a wave e chega antes. Quem chega primeiro escolhe a luta.</dd></div>
+<div><dt>Ganhamos a luta</dt><dd>Torre, dragão ou Barão na hora. Ninguém persegue o último com pouca vida.</dd></div>
+<div><dt>Eu estou longe ou morto</dt><dd>Não luta. Limpa a wave, recua e me espera.</dd></div>
+<div><dt>Eu estou atrás</dt><dd>Acontece. Segura o jogo, me deixa farmar e junta em quem estiver melhor. Nada de render cedo.</dd></div>
+</dl></section>
+
+<section class="role w"><h2>Jogando com um Viego</h2>
+<ul>
+<li><b>Apareceu um inimigo do nosso lado?</b> Sou eu no corpo dele. Continua a luta comigo.</li>
+<li><b>Prende primeiro, eu entro depois.</b> Se eu abrir a luta sozinho, tomo todo o controle do time deles.</li>
+<li><b>Guarda o peel pra quando eu entrar.</b> Escudo, cura e ult valem mais aí do que antes da luta.</li>
+<li><b>Me ajuda no ban:</b> Jax, Poppy e Rammus atrapalham muito o Viego.</li>
+</ul></section>
+</main>
+<footer class="w"><div>Números da ranqueada solo/duo da temporada 2026, vistos no <a href="https://op.gg/pt/lol/summoners/br/neveshardd-BR01">OP.GG</a> em 22/12/2026. Página de fã, sem vínculo com a Riot Games. Imagens: Riot Games, via Data Dragon.</div></footer>
+
+<script>
+{
+const R=[
+["top","Top","Pega um tanque que começa luta",["Ornn","Malphite","Shen","Sion",["KSante","K'Sante"]],"Eu já sou o dano físico que entra. Com um tanque na frente, o time deles não consegue focar em mim.",["Joga seguro e não morre pra gank. Empatar a rota já está ótimo.","Guarda o Teleporte pra luta de dragão ou Barão.","Na luta, entra primeiro e prende o carry. Eu chego logo atrás.","Shen: ulta em mim quando eu entrar."]],
+["mid","Mid","Pega um mago com controle",["Orianna","Ahri","Galio","Lissandra",["TwistedFate","Twisted Fate"]],"Eu dou dano físico, então dano mágico no mid impede que eles comprem só armadura.",["Empurra a wave e vem comigo no rio. 2 contra 2 com o seu controle é nosso.","Segura o controle pro alvo que eu for pular.","Orianna: bola em mim. Galio: ulta em mim.","Se for roamar, avisa com ping que eu acompanho."]],
+["adc","ADC","Pega um ADC que ajuda de longe",["Ashe","Jhin","Varus",["MissFortune","Miss Fortune"],"Sivir"],"Lentidão, raiz e dano em área abrem a luta pra mim, e você não depende de proteção o tempo todo.",["Farma e sobrevive. Não precisa ganhar o bot sozinho.","Na luta, bate no alvo mais perto. Eu cuido da linha de trás.","Se ficar muito atrás, libera o suporte pra jogar comigo e pega farm seguro.","Se ficar forte, avisa: o suporte fica com você e eu jogo do seu lado."]],
+["sup","Suporte","Pega alguém que me proteja ou prenda",["Lulu","Milio","Nami","Braum","Thresh","Nautilus"],"Você é quem mais muda o jogo comigo. Com um bom peel, eu fico vivo o bastante pra resetar.",["Começo: ajuda o ADC normalmente e coloca visão no rio.","ADC muito atrás: larga o bot e vem comigo. Ward, peel e escudo em mim.","ADC bem: fica com ele e aparece nos objetivos.","Itens que ajudam: Juramento do Cavaleiro em mim, Redenção, Medalhão ou Bênção de Mikael."]]
+];
+const img=c=>{const [id,n]=Array.isArray(c)?c:[c,c];return `<div><img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/${id}.png" alt="" width="64" height="64">${n}</div>`};
+const tabs=document.getElementById("tabs"),panels=document.getElementById("panels");
+tabs.innerHTML=R.map(r=>`<button role="tab" id="t-${r[0]}" aria-controls="p-${r[0]}">${r[1]}</button>`).join("");
+panels.innerHTML=R.map(r=>`<div class="panel" role="tabpanel" id="p-${r[0]}" aria-labelledby="t-${r[0]}"><div><h3>${r[2]}</h3><div class="ch">${r[3].map(img).join("")}</div><p class="dim">${r[4]}</p></div><div><h3>O que fazer</h3><ul>${r[5].map(x=>`<li>${x}</li>`).join("")}</ul><p class="dim">Manda bem em outro campeão? Vai nele. Conforto vale mais que a lista.</p></div></div>`).join("");
+const show=k=>R.forEach(([id])=>{document.getElementById("t-"+id).setAttribute("aria-selected",id===k);document.getElementById("p-"+id).hidden=id!==k});
+tabs.onclick=e=>{const b=e.target.closest("button");if(b){const k=b.id.slice(2);show(k);history.replaceState(null,"","#"+k)}};
+const fromHash=()=>{const h=location.hash.slice(1);show(R.some(r=>r[0]===h)?h:"top")};
+addEventListener("hashchange",fromHash);fromHash();
+}
+</script>
+</body>
+</html>
