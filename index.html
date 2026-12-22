@@ -28,9 +28,11 @@ nav{display:flex;gap:26px;margin-top:20px;font:700 21px Figtree,system-ui,sans-s
 nav a{padding-block:8px}
 section{border-top:1px solid #3a3a3a;margin-top:38px;padding-top:26px}
 .c{display:grid;grid-template-columns:repeat(5,1fr);margin:18px 0 0;padding:0;list-style:none;font-size:14px;line-height:1.25}
-.c img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 15%;margin-bottom:6px}
+.c img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 15%}
+.c li{position:relative;overflow:hidden}
+.c span{position:absolute;inset:auto 0 0;min-height:40px;display:grid;place-items:center;padding:5px 3px;text-align:center;font-weight:600;color:#fff;background:rgb(20 20 20/.38);-webkit-backdrop-filter:blur(12px) saturate(1.5);backdrop-filter:blur(12px) saturate(1.5)}
 footer{margin-top:44px;padding-bottom:36px;font-size:13px;color:#a3a3a3}
-@media(max-width:600px){body{font-size:16px}.splash{height:230px;object-position:68% 0}.c{font-size:13px;margin-inline:-18px}.c li{padding-left:0;text-align:center}}
+@media(max-width:600px){body{font-size:16px}.splash{height:230px;object-position:68% 0}.c{font-size:13px;line-height:1.15;margin-inline:-18px}.c img{aspect-ratio:3/5}}
 </style>
 </head>
 <body>
@@ -69,7 +71,7 @@ footer{margin-top:44px;padding-bottom:36px;font-size:13px;color:#a3a3a3}
 <footer>Meu <a href="https://op.gg/pt/lol/summoners/br/neveshardd-BR01">op.gg</a>. Imagens da Riot Games, página sem vínculo com ela.</footer>
 <script>
 {
-for(const u of document.querySelectorAll("[data-c]"))u.innerHTML=u.dataset.c.split(",").map(x=>{const [i,n=i]=x.split(":");return `<li><img loading="lazy" src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/${i}_0.jpg" alt="">${n}</li>`}).join("");
+for(const u of document.querySelectorAll("[data-c]"))u.innerHTML=u.dataset.c.split(",").map(x=>{const [i,n=i]=x.split(":");return `<li><img loading="lazy" src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/${i}_0.jpg" alt=""><span>${n}</span></li>`}).join("");
 if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
 const T={IRON:"Ferro",BRONZE:"Bronze",SILVER:"Prata",GOLD:"Ouro",PLATINUM:"Platina",EMERALD:"Esmeralda",DIAMOND:"Diamante",MASTER:"Mestre",GRANDMASTER:"Grão-Mestre",CHALLENGER:"Desafiante"};
 const get=u=>fetch(u).then(r=>r.ok?r.json():Promise.reject());
