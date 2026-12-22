@@ -37,34 +37,34 @@ footer{margin-top:44px;padding-bottom:36px;font-size:13px;color:#a3a3a3}
 <img class="splash" src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Viego_0.jpg" alt="Viego">
 <main>
 <h1>neveshardd</h1>
-<p>Mono Viego jungle, D2 na main. Essa conta é a smurf<span id="elo"></span>. <span id="num"></span></p>
-<p>Eu costumo carregar essas partidas, mas rende muito mais com o time jogando junto. Acha sua lane:</p>
+<p>Sou mono Viego jungle. Minha conta principal é Diamante 2 e essa aqui é a smurf<span id="elo"></span>. <span id="num"></span></p>
+<p>Eu costumo carregar essas partidas, mas fica bem mais fácil se o time jogar junto comigo. Clica na sua lane pra ver o que pegar e o que fazer:</p>
 <nav><a href="#top">top</a><a href="#mid">mid</a><a href="#adc">adc</a><a href="#sup">sup</a></nav>
 
 <section id="top"><h2>Top</h2>
 <ul class="c" data-c="Ornn,Malphite,Shen,Sion,KSante:K'Sante"></ul>
-<p>Tanque, por favor. Eu já sou o AD que pula no meio, se o top também for papel a gente explode junto. Não precisa ganhar a lane, só não morre pra gank e guarda o TP pro dragão. Na luta vc entra e eu vou atrás. Se for de Shen, ulta em mim.</p></section>
+<p>Tanque, por favor. Eu pulo no meio do time deles e morro rápido se não tiver ninguém na frente segurando o dano. Não precisa ganhar a lane, só não morre pra gank e guarda o TP pro dragão. Na luta vc entra e eu vou atrás. Se for de Shen, ulta em mim.</p></section>
 
 <section id="mid"><h2>Mid</h2>
 <ul class="c" data-c="Orianna,Ahri,Galio,Lissandra,TwistedFate:Twisted Fate"></ul>
-<p>AP com stun, root, qualquer coisa que segure alguém. Se vier Zed ou Yasuo eles fecham armadura e acabou o jogo pra nós dois. Empurra a wave e desce comigo no rio que 2v2 com seu CC a gente ganha. De Orianna deixa a bola em mim.</p></section>
+<p>Um mago AP que tenha stun ou root. Eu já sou AD, então se o mid também for (Zed, Yasuo), eles compram só armadura e param nós dois. Empurra a wave e desce comigo no rio que 2v2 com seu CC a gente ganha. De Orianna deixa a bola em mim.</p></section>
 
 <section id="adc"><h2>ADC</h2>
 <ul class="c" data-c="Ashe,Jhin,Varus,MissFortune:Miss Fortune,Sivir"></ul>
-<p>Pega um que ajude mesmo sem estar fidado. Farma e bate em quem estiver mais perto, da backline cuido eu.</p>
-<p>Se a lane desandar, o sup vai sair e vir comigo. Não é pra te punir, é pra não perder o jogo: fica na torre, pega o farm e volta quando tiver item. Se vc estiver amassando é o contrário, o sup fica e eu jogo pra vc.</p></section>
+<p>Pega um ADC que ajude na luta mesmo sem estar forte, com slow, root ou dano em área. Farma, e na luta bate em quem estiver mais perto de vc. Eu cuido do ADC e do mid deles.</p>
+<p>Se vc ficar muito atrás na lane, o sup vai sair e vir comigo. Não é pra te punir, é pra não perder o jogo: fica na torre, pega o farm e volta quando tiver item. Se vc estiver forte é o contrário: o sup fica com vc e eu jogo pra te ajudar.</p></section>
 
 <section id="sup"><h2>Sup</h2>
 <ul class="c" data-c="Lulu,Milio,Nami,Thresh,Nautilus"></ul>
-<p>Vc é quem mais muda meu jogo. Começa normal com o AD. Se ele estiver 0/3 e sem jeito, <b>larga o bot e cola em mim</b>: ward, escudo, peel. Guarda tudo pra hora que eu entrar, antes disso não adianta.</p>
-<p>Juramento do Cavaleiro em mim é muito bom. Mikael se eles tiverem muito CC.</p></section>
+<p>Vc é quem mais muda meu jogo. Começa normal no bot com o ADC. Se ele estiver muito atrás, tipo 0/3, <b>larga o bot e vem jogar comigo</b>: coloca ward onde eu for e me protege. Guarda escudo, cura e ult pra hora que eu entrar na luta.</p>
+<p>Itens: Juramento do Cavaleiro ligado em mim é muito bom. Se eles tiverem muito stun, faz Bênção de Mikael e usa em mim.</p></section>
 
 <section><h2>Durante o jogo</h2>
-<p>Se aparecer um inimigo do nosso lado batendo neles, sou eu. O Viego vira quem ele mata.</p>
+<p>Quando o Viego mata alguém, ele vira aquele campeão por uns segundos. Então, se vc vir um campeão deles lutando do nosso lado, sou eu.</p>
 <p>Dragão e Barão: empurra a wave antes e chega cedo. Ganhou a luta, pega torre ou objetivo, não corre atrás do cara com 50 de vida.</p>
 <p>Se eu estiver morto ou do outro lado do mapa, não luta. E se quem estiver forte for vc, fala no chat que a gente joga em volta de vc, sem ego.</p>
-<p>Se eu começar mal, calma e não dá ff aos 15.</p>
-<p>Ban: Jax, Poppy ou Rammus se der.</p></section>
+<p>Se eu começar mal, não dá ff cedo. Me deixa farmar que eu volto pro jogo.</p>
+<p>Se puder banir por mim: Jax, Poppy ou Rammus.</p></section>
 </main>
 <footer>Meu <a href="https://op.gg/pt/lol/summoners/br/neveshardd-BR01">op.gg</a>. Imagens da Riot Games, página sem vínculo com ela.</footer>
 <script>
@@ -75,8 +75,8 @@ const T={IRON:"Ferro",BRONZE:"Bronze",SILVER:"Prata",GOLD:"Ouro",PLATINUM:"Plati
 const get=u=>fetch(u).then(r=>r.ok?r.json():Promise.reject());
 get("https://raw.githubusercontent.com/neveshardd/viego/main/stats.json").catch(()=>get("stats.json")).then(s=>{
 const pc=(a,b)=>Math.round(a/b*100)+"%",apex=/MASTER|CHALL/.test(s.tier);
-document.getElementById("elo").textContent=`, ${T[s.tier]||s.tier}${apex?"":" "+s.div} agora`;
-document.getElementById("num").textContent=`${s.play} ranqueadas, ${pc(s.win,s.play)} de vitória. De Viego foram ${s.viegoPlay}, com ${pc(s.viegoWin,s.viegoPlay)}.`;
+document.getElementById("elo").textContent=`, que está no ${T[s.tier]||s.tier}${apex?"":" "+s.div}`;
+document.getElementById("num").textContent=`Nesta temporada joguei ${s.play} ranqueadas nela. Em ${s.viegoPlay} eu fui de Viego e ganhei ${s.viegoWin}, ou seja, ${pc(s.viegoWin,s.viegoPlay)} de vitória com ele.`;
 }).catch(()=>{});
 }
 </script>
